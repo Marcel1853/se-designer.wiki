@@ -16,4 +16,6 @@ changed. It finds your blueprints in the game's usual blueprint folder (also und
 
 **Settings → Version and updates** shows your version. SE Designer checks on start whether there is a new one on
 GitHub (can be switched off) and shows “Update x.y.z” at the top. One click installs it: the AppImage replaces itself
-and restarts, `.deb`/`.rpm` open in your software manager, on Windows the installer starts.
+and restarts, `.deb`/`.rpm` are installed after the system password prompt and SE Designer restarts (if you cancel, the package
+opens in your software manager); on Windows the installer runs without the wizard and restarts SE Designer
+(untested).

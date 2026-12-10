@@ -163,8 +163,9 @@ editor always show the current bindings.
 | Shift + drag (block in hand) | place a **row or area** at once |
 | Ctrl + H | **Replace blocks** (also in the context menu) |
 | N (while pasting) | **mirror** the copy or module (left ↔ right) |
+| Page Up / Page Down (pasting into empty space) | move the plane of the floating preview |
 | R / F / V | rotate around Y / X / Z (Shift: reverse) |
-| Ctrl + C / V, Shift + D, X / Del | copy / paste, duplicate, delete |
+| Ctrl + X / C / V, Shift + D, X / Del | cut / copy / paste, duplicate, delete |
 | Ctrl + Z / Y | undo / redo |
 | M | symmetry mode (like in the game) |
 | H, Page Up / Page Down | look inside: hide layers and step through them |
@@ -191,17 +192,41 @@ preview shows the mount faces. DLC blocks can only be placed if you ticked the D
 row, diagonally an area – on the layer where the first block would go. The preview shows how many blocks are added;
 occupied spots are skipped. Releasing places everything as one step (Ctrl+Z takes it back), Esc cancels.
 
+**Block bar at the bottom:** drag its top edge to make it taller or smaller (double-click: default height); a taller
+bar shows more rows. The **Categories** button opens a menu with all categories and their blocks – picking a block
+opens its variant group in the bar.
+
 **Wheel suspensions:** while placing, and while the mouse is over a suspension or its wheel, a marker shows whether it
 is the **right way up**: green ✓ right way up, red ✗ upside down (the wheel would be on top), yellow ! on its side. If
 the suspension is selected, all selected ones get a marker and one shared label, e.g. “4 × right way up · 1 × upside
 down”. The reference is the build area below the blueprint. If you build suspensions the other way round on purpose,
 turn the marker off with **Suspension** in the view bar.
 
+## Editing: cut, move, paste
+
+The **Edit** group in the toolbar: cut, copy, paste, delete, move. Next to it the **Rotate around ▾** and **Mirror on ▾** menus;
+tooltips show the keys.
+
+- **Cut** (Ctrl + X): copies the selection and removes it in one step. Wheels go along with their suspensions.
+- **Move:** the button shows three arrows at the selection (X red, Y green, Z blue). Drag an arrow to move cell by
+  cell, release to apply (one step), Esc ends the tool. G and the arrow keys still work.
+- **Overwrite:** blocks in the way while moving or pasting are shown orange. Before they are replaced you are asked
+  („N existing blocks will be replaced“). „Don't ask again“ works for this session or for good; it can be switched
+  back on in **Settings**. Replacing plus moving or pasting is one step, Ctrl+Z brings everything back. Red is only
+  for what can't work (other grid size, missing DLC).
+- **Paste:** the preview shows the real blocks, rotated and mirrored. If the mouse points into empty space, the copy
+  floats on a plane at the height of the ship (**Page Up / Page Down** moves the plane) and can be placed there
+  without a mount point – then push it to the ship with the arrows. When saving, SE Designer warns about **loose
+  parts**: in the game they stay at first but break off as soon as a block in the grid is removed.
+
 ## Mirroring
 
-Forgot mirror mode? In the **Mirror on** bar (choose the axis):
+Forgot mirror mode? In the **Mirror on ▾** menu (choose the axis at the top):
 
-- **in place** mirrors the selection at its own center, **copy − / +** puts the mirrored copy right next to it.
+- **Mirrored copy** puts the mirrored selection in your hand as a preview: click places it, **N** mirrors it again,
+  Esc cancels. Without a selection it takes what you already copied; with a copy in hand the entry is called
+  **Mirror copy in hand**.
+- **in place** mirrors the selection at its own center.
 - **at mirror plane** puts the mirrored copy at the grid's mirror plane (set with **M**), e.g. the thrusters of the
   left side onto the right. Without a mirror plane on that axis, it mirrors at the grid's center.
 - While **pasting** (a copy or a module), **N** mirrors left ↔ right as you are looking; press N again to undo it.

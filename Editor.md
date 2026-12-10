@@ -171,8 +171,9 @@ tauschen, Alt + links ein- oder ausschalten. Die Hinweise im Editor zeigen immer
 | Umschalt + Ziehen (Block in der Hand) | **Reihe oder Fläche** auf einmal setzen |
 | Strg + H | **Blöcke ersetzen** (auch im Kontextmenü) |
 | N (beim Einfügen) | Kopie bzw. Baustein **spiegeln** (links ↔ rechts) |
+| Bild↑ / Bild↓ (beim Einfügen ins Leere) | Ebene der freien Vorschau verschieben |
 | R / F / V | drehen um Y / X / Z (Umschalt: andersherum) |
-| Strg + C / V, Umschalt + D, X / Entf | kopieren / einfügen, duplizieren, löschen |
+| Strg + X / C / V, Umschalt + D, X / Entf | ausschneiden / kopieren / einfügen, duplizieren, löschen |
 | Strg + Z / Y | rückgängig / wiederholen |
 | M | Spiegelmodus (wie im Spiel) |
 | H, Bild↑ / Bild↓ | Ins Innere schauen: Ebenen ausblenden und blättern |
@@ -201,17 +202,43 @@ entsteht eine Reihe, schräg eine Fläche – auf der Schicht, in die der erste 
 Blöcke dazukommen; belegte Plätze werden übersprungen. Loslassen setzt alles als einen Schritt (Strg+Z nimmt ihn
 zurück), Esc bricht ab.
 
+**Blockleiste unten:** Am oberen Rand größer oder kleiner ziehen (Doppelklick: Standardhöhe); eine höhere Leiste
+zeigt mehr Reihen. Der Knopf **Kategorien** öffnet ein Menü mit allen Kategorien und ihren Blöcken – ein gewählter
+Block öffnet unten seine Variantengruppe.
+
 **Radaufhängungen:** Beim Platzieren und wenn die Maus über einer Aufhängung oder ihrem Rad ist, zeigt eine Markierung,
 ob sie **richtig herum** sitzt: grünes ✓ richtig herum, rotes ✗ steht auf dem Kopf (das Rad säße oben), gelbes ! liegt
 seitlich. Ist die Aufhängung ausgewählt, bekommen alle ausgewählten eine Markierung und eine gemeinsame Beschriftung,
 z. B. „4 × richtig herum · 1 × auf dem Kopf“. Maßgeblich ist der Bauplatz unter der Blaupause. Baust du Aufhängungen
 absichtlich anders herum, schalte die Markierung in der Ansichtsleiste mit **Radaufhängung** aus.
 
+## Bearbeiten: Ausschneiden, Verschieben, Einfügen
+
+Die Gruppe **Bearbeiten** in der Werkzeugleiste: Ausschneiden, Kopieren, Einfügen, Löschen, Verschieben. Dazu die
+Menüs **Drehen um ▾** und **Spiegeln an ▾**; die Tooltips zeigen die Tasten.
+
+- **Ausschneiden** (Strg + X): kopiert die Auswahl und entfernt sie in einem Schritt. Räder gehen mit ihren
+  Aufhängungen mit.
+- **Verschieben:** Der Knopf zeigt drei Pfeile an der Auswahl (X rot, Y grün, Z blau). An einem Pfeil ziehen
+  verschiebt Zelle für Zelle, Loslassen übernimmt (ein Schritt), Esc beendet das Werkzeug. G und die Pfeiltasten
+  gehen weiter.
+- **Überschreiben:** Liegen beim Verschieben oder Einfügen Blöcke im Weg, werden sie orange markiert. Vor dem Ersetzen
+  kommt die Frage „N vorhandene Blöcke werden ersetzt“. Mit „Nicht mehr fragen“ gilt das für diese Sitzung oder für
+  immer; unter **Einstellungen** lässt sich die Frage wieder einschalten. Ersetzen samt Verschieben oder Einfügen ist
+  ein Schritt, Strg+Z holt alles zurück. Rot bleibt nur, was nicht geht (andere Grid-Größe, fehlendes DLC).
+- **Einfügen:** Die Vorschau zeigt die echten Blöcke, gedreht und gespiegelt. Zeigt die Maus ins Leere, schwebt die
+  Kopie auf einer Ebene auf Höhe des Schiffs (**Bild↑ / Bild↓** verschiebt die Ebene) und lässt sich dort auch ohne
+  Montagepunkt setzen – danach mit den Pfeilen ans Schiff schieben. Beim Speichern weist SE Designer auf **lose
+  Teile** hin: Im Spiel bleiben sie zunächst dran, fallen aber ab, sobald im Grid ein Block entfernt wird.
+
 ## Spiegeln
 
-Spiegelmodus vergessen? In der Leiste **Spiegeln an** (Achse wählen):
+Spiegelmodus vergessen? Im Menü **Spiegeln an ▾** (oben die Achse wählen):
 
-- **an Ort** spiegelt die Auswahl an ihrer eigenen Mitte, **Kopie − / +** legt die gespiegelte Kopie direkt daneben.
+- **Gespiegelt kopieren** nimmt die gespiegelte Auswahl als Vorschau in die Hand: Klick setzt, **N** spiegelt
+  nochmal, Esc bricht ab. Ohne Auswahl wird das genommen, was du schon kopiert hast; mit einer Kopie in der Hand heißt
+  der Eintrag **Kopie in der Hand spiegeln**.
+- **an Ort** spiegelt die Auswahl an ihrer eigenen Mitte.
 - **an Spiegelebene** legt die gespiegelte Kopie an der Spiegelebene des Grids an (mit **M** gesetzt), z. B. die
   Triebwerke der linken Seite auf die rechte. Ohne Spiegelebene auf der Achse wird an der Mitte des Grids gespiegelt.
 - Beim **Einfügen** (Kopie oder Baustein) spiegelt **N** links ↔ rechts, so wie du gerade schaust; nochmal N hebt es auf.

@@ -17,4 +17,6 @@ unter Proton) und im Workshop-Ordner.
 
 Unter **Einstellungen → Version und Updates** siehst du deine Version. SE Designer prüft beim Start, ob es auf GitHub
 eine neue gibt (abschaltbar), und zeigt oben „Update x.y.z“. Mit einem Klick wird installiert: Das AppImage ersetzt
-sich selbst und startet neu, `.deb`/`.rpm` öffnen sich in der Softwareverwaltung, unter Windows startet der Installer.
+sich selbst und startet neu, `.deb`/`.rpm` werden nach der Passwortabfrage des Systems installiert und SE Designer startet neu (abgebrochen: das
+Paket öffnet sich in der Softwareverwaltung), unter Windows läuft der Installer ohne Assistent und startet SE Designer
+danach neu (ungetestet).
